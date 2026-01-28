@@ -1,0 +1,12 @@
+{
+  "name": "adv-web",
+  "version": "1.0.0",
+  "main": "app.js",
+  "type": "module",  // <--- Ye line add karein
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.33.2"
+  }
+}
